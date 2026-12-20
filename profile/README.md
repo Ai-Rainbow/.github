@@ -7,6 +7,10 @@
 <p align="center">让 RGB 键盘显示 AI Agent 的工作状态。任务开始时亮灯，最后一个任务结束后恢复空闲灯效。</p>
 
 <p align="center">
+  <a href="https://github.com/AI-Rainbow/Skill/archive/refs/heads/main.zip"><img src="https://raw.githubusercontent.com/AI-Rainbow/.github/main/profile/download-skill.svg" width="286" alt="📥 一键下载 Skill"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/AI-Rainbow/Skill">查看项目</a> ·
   <a href="https://github.com/AI-Rainbow/Skill#键盘能接吗">检查键盘兼容性</a> ·
   <a href="https://github.com/AI-Rainbow/Skill#安装和试灯">安装和试灯</a> ·
