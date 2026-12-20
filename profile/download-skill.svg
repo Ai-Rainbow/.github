@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="286" height="62" viewBox="0 0 286 62" role="img" aria-label="📥 一键下载 Skill">
+  <title>📥 一键下载 Skill</title>
+  <defs>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2=".15">
+      <stop stop-color="#20ebc6"/><stop offset=".25" stop-color="#56b2ff"/><stop offset=".5" stop-color="#ac85ff"/><stop offset=".75" stop-color="#ff71c5"/><stop offset="1" stop-color="#ffc452"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2="1" y2=".25">
+      <stop stop-color="#0d2631"/><stop offset=".5" stop-color="#191833"/><stop offset="1" stop-color="#30192e"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="283" height="59" rx="16" fill="url(#base)" stroke="url(#edge)" stroke-width="3"/>
+  <path d="M36 18v17m-7-7 7 7 7-7M24 35v5a3 3 0 0 0 3 3h18a3 3 0 0 0 3-3v-5" fill="none" stroke="#55ffda" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="Segoe UI, Noto Sans SC, Microsoft YaHei, PingFang SC, sans-serif" font-weight="700" text-anchor="middle">
+    <text x="133" y="39" font-size="22" fill="#fff">一键下载 Skill</text>
+    <path d="M218 19v24" stroke="#ffffff" stroke-opacity=".25"/>
+    <text x="250" y="37" font-size="16" letter-spacing="1" fill="#ffce85">ZIP</text>
+  </g>
+</svg>
